@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechNova | Kompyuterlar Do'koni</title>
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body class="dark">
+    <header class="header" id="header">
+      <div class="container navbar">
+        <a href="#" class="logo" data-i18n="logo">TechNova</a>
+        
+        <nav class="nav" id="nav-menu">
+          <ul class="nav__list">
+            <li><a href="#hero" class="nav__link active" data-i18n="nav_home">Asosiy</a></li>
+            <li><a href="#catalog" class="nav__link" data-i18n="nav_catalog">Katalog</a></li>
+            <li><a href="#deals" class="nav__link" data-i18n="nav_deals">Aksiyalar</a></li>
+            <li><a href="#pricing" class="nav__link" data-i18n="nav_pricing">To'lov</a></li>
+          </ul>
+          <button class="nav__close" id="nav-close">
+            <i data-lucide="x"></i>
+          </button>
+        </nav>
+
+        <div class="nav__actions">
+          <button class="theme-toggle" id="theme-toggle">
+            <i data-lucide="sun"></i>
+          </button>
+
+          <div class="lang-switcher">
+            <i data-lucide="globe" class="lang-icon"></i>
+            <button class="lang-btn active" data-lang="uz">UZ</button>
+            <button class="lang-btn" data-lang="ru">RU</button>
+            <button class="lang-btn" data-lang="en">EN</button>
+          </div>
+          
+          <div class="cart-wrapper">
+            <button class="cart-btn" id="cart-open">
+              <i data-lucide="shopping-cart"></i>
+              <span class="cart-badge" id="cart-count">0</span>
+            </button>
+          </div>
+
+          <button class="nav__toggle" id="nav-toggle">
+            <i data-lucide="menu"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero" id="hero">
+        <div class="container hero__content">
+          <h1 class="hero__title" data-i18n="hero_title">Kelajak Texnologiyalari Siz Uchun</h1>
+          <p class="hero__subtitle" data-i18n="hero_subtitle">Eng so'nggi noutbuklar, kuchli ShK va komponentlar eng hamyonbop narxlarda.</p>
+          <a href="#catalog" class="btn btn--primary" data-i18n="hero_cta">
+            Mahsulotlarni ko'rish
+            <i data-lucide="arrow-right"></i>
+          </a>
+        </div>
+      </section>
+
+      <!-- Catalog Section -->
+      <section class="catalog section" id="catalog">
+        <div class="container">
+          <h2 class="section__title" data-i18n="catalog_title">Mahsulotlar Katalogi</h2>
+          
+          <div class="filter-bar">
+            <button class="filter-btn active" data-category="all" data-i18n="cat_all">Barchasi</button>
+            <button class="filter-btn" data-category="laptops" data-i18n="cat_laptops">Noutbuklar</button>
+            <button class="filter-btn" data-category="pcs" data-i18n="cat_pcs">Shaxsiy kompyuterlar</button>
+            <button class="filter-btn" data-category="accessories" data-i18n="cat_acc">Aksessuarlar</button>
+            <button class="filter-btn" data-category="components" data-i18n="cat_comp">Komponentlar</button>
+          </div>
+
+          <div class="product-grid" id="product-grid">
+            <!-- Products will be injected by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Deals Section -->
+      <section class="deals section" id="deals">
+        <div class="container">
+          <div class="deals__banner">
+            <div class="deals__info">
+              <h2 class="deals__title" data-i18n="deals_title">Haftalik Super Chegirmalar</h2>
+              <p class="deals__subtitle" data-i18n="deals_subtitle">Shoshiling, taklif cheklangan vaqt oralig'ida amal qiladi!</p>
+              
+              <div class="countdown" id="countdown">
+                <div class="countdown__item">
+                  <span id="days">00</span>
+                  <p data-i18n="time_days">Kun</p>
+                </div>
+                <div class="countdown__item">
+                  <span id="hours">00</span>
+                  <p data-i18n="time_hours">Soat</p>
+                </div>
+                <div class="countdown__item">
+                  <span id="minutes">00</span>
+                  <p data-i18n="time_min">Daqiqa</p>
+                </div>
+                <div class="countdown__item">
+                  <span id="seconds">00</span>
+                  <p data-i18n="time_sec">Soniya</p>
+                </div>
+              </div>
+            </div>
+            <div class="deals__icon">
+              <i data-lucide="clock" class="icon-large"></i>
+            </div>
+          </div>
+
+          <div class="deals__grid" id="deals-grid">
+            <!-- Featured deals injected by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing / Installment -->
+      <section class="pricing section" id="pricing">
+        <div class="container">
+          <h2 class="section__title" data-i18n="pricing_title">To'lov va Muddatli To'lov</h2>
+          <div class="pricing__table-wrapper">
+            <table class="pricing__table">
+              <thead>
+                <tr>
+                  <th data-i18n="price_option">Variant</th>
+                  <th data-i18n="price_period">Muddat</th>
+                  <th data-i18n="price_markup">Ustama</th>
+                  <th data-i18n="price_benefit">Afzalligi</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-i18n="opt_cash">Naqd to'lov</td>
+                  <td>0</td>
+                  <td>0%</td>
+                  <td><i data-lucide="check"></i> <span data-i18n="benefit_cash">Minimal narx</span></td>
+                </tr>
+                <tr class="pricing__highlight">
+                  <td data-i18n="opt_6m">6 oylik bo'lib to'lash</td>
+                  <td>6 <span data-i18n="month_short">oy</span></td>
+                  <td>12%</td>
+                  <td><i data-lucide="check"></i> <span data-i18n="benefit_6m">Hamyonbop foiz</span></td>
+                </tr>
+                <tr>
+                  <td data-i18n="opt_12m">12 oylik bo'lib to'lash</td>
+                  <td>12 <span data-i18n="month_short">oy</span></td>
+                  <td>22%</td>
+                  <td><i data-lucide="check"></i> <span data-i18n="benefit_12m">Kichik oylik to'lov</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div class="footer__about">
+          <h3 class="logo">TechNova</h3>
+          <p data-i18n="footer_desc">Biz sizga eng sifatli texnikalarni eng maqbul sharoitlarda yetkazib beramiz.</p>
+        </div>
+        <div class="footer__links">
+          <h4 data-i18n="footer_links_title">Tezkor Linklar</h4>
+          <ul>
+            <li><a href="#hero" data-i18n="nav_home">Asosiy</a></li>
+            <li><a href="#catalog" data-i18n="nav_catalog">Katalog</a></li>
+            <li><a href="#deals" data-i18n="nav_deals">Aksiyalar</a></li>
+            <li><a href="#pricing" data-i18n="nav_pricing">To'lov</a></li>
+          </ul>
+        </div>
+        <div class="footer__contact">
+          <h4 data-i18n="footer_contact_title">Kontaktlar</h4>
+          <p><i data-lucide="phone"></i> +998 71 200 00 00</p>
+          <p><i data-lucide="map-pin"></i> Toshkent sh., Yunusobod t., 4-mavze</p>
+          <a href="https://t.me/technova" class="telegram-link">
+            <i data-lucide="send"></i> Telegram
+          </a>
+        </div>
+      </div>
+      <div class="footer__bottom container">
+        <p>&copy; 2024 TechNova. <span data-i18n="all_rights">Barcha huquqlar himoyalangan.</span></p>
+        <div class="socials">
+          <a href="#"><i data-lucide="facebook"></i></a>
+          <a href="#"><i data-lucide="instagram"></i></a>
+          <a href="#"><i data-lucide="twitter"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
+
